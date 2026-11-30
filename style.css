@@ -458,6 +458,10 @@ h3 {
     background-color: var(--cream);
 }
 
+#currency {
+    scroll-margin-top: 6rem;
+}
+
 .fact-grid,
 .card-grid,
 .topic-grid,
@@ -504,6 +508,38 @@ h3 {
 .feature-card {
     border-top: 4px solid var(--gold);
     background: linear-gradient(180deg, #ffffff 0%, #f9faf7 100%);
+}
+
+.currency-card {
+    border-top: 4px solid var(--gold);
+}
+
+.currency-card--current {
+    background: linear-gradient(180deg, #ffffff 0%, #f9faf7 100%);
+}
+
+.currency-period {
+    margin: 0 0 0.75rem;
+    color: var(--green);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.currency-mark {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    margin: 0 0 1rem;
+    border-radius: 50%;
+    background-color: var(--green-light);
+    color: var(--green-dark);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.currency-card--current .currency-mark {
+    background-color: var(--gold);
 }
 
 .feature-tag {
