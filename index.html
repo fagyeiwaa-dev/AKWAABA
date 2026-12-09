@@ -1,6 +1,11 @@
+<!--
+    Home page for Explore Ghana.
+    This page introduces Ghana's culture, food, regions, travel highlights, and contact options.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Document metadata and shared resources -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Explore Ghana | Discover the Beauty of Ghana</title>
@@ -9,18 +14,21 @@
     <script src="image-interactions.js" defer></script>
 </head>
 <body>
+    <!-- Main site header and navigation -->
     <header class="site-header site-header--overlay">
         <div class="container header-content">
             <a class="brand brand-logo" href="index.html" aria-label="Akwaaba — Explore Ghana home">
                 <img src="images/logo/logo.jpg" alt="Explore Ghana logo" class="brand-logo-image">
             </a>
             <nav aria-label="Main navigation">
+                <!-- Desktop navigation links -->
                 <ul class="navigation">
                     <li><a href="index.html" aria-current="page">Home</a></li>
                     <li><a href="about.html">About Ghana</a></li>
                     <li><a href="culture.html">Culture &amp; Attractions</a></li>
                     <li><a href="food.html">Ghanaian Food</a></li>
                 </ul>
+                <!-- Mobile navigation menu -->
                 <details class="mobile-menu">
                     <summary aria-label="Open or close the main menu">
                         <span class="menu-icon" aria-hidden="true"></span>
@@ -37,6 +45,7 @@
     </header>
 
     <main>
+        <!-- Hero introduction and primary page actions -->
         <section class="hero" id="home">
             <div class="container hero-content">
                 <p class="eyebrow">A journey through West Africa</p>
@@ -49,6 +58,7 @@
             </div>
         </section>
 
+        <!-- Quick facts about Ghana -->
         <section class="section" id="about">
             <div class="container">
                 <p class="eyebrow">A little about Ghana</p>
@@ -75,6 +85,7 @@
             </div>
         </section>
 
+        <!-- Cultural traditions overview -->
         <section class="section" id="culture">
             <div class="container">
                 <p class="eyebrow">Traditions and creativity</p>
@@ -101,6 +112,7 @@
             </div>
         </section>
 
+        <!-- Popular Ghanaian foods -->
         <section class="section section-soft" id="food">
             <div class="container">
                 <p class="eyebrow">A taste of local life</p>
@@ -135,6 +147,7 @@
             </div>
         </section>
 
+        <!-- List of Ghana's 16 administrative regions -->
         <section class="section" id="regions">
             <div class="container">
                 <p class="eyebrow">North, south, east, and west</p>
@@ -161,6 +174,7 @@
             </div>
         </section>
 
+        <!-- Suggested travel themes -->
         <section class="section section-soft" id="inspiration">
             <div class="container">
                 <p class="eyebrow">Make it your journey</p>
@@ -183,6 +197,7 @@
             </div>
         </section>
 
+        <!-- Region highlights and practical travel tips -->
         <section class="section" id="regions-guide">
             <div class="container">
                 <p class="eyebrow">Plan your route</p>
@@ -229,6 +244,7 @@
             </div>
         </section>
 
+        <!-- Travel inquiry form -->
         <section class="section contact-section" id="contact">
             <div class="container contact-layout">
                 <div>
@@ -257,6 +273,7 @@
     <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
 
     <script>
+        // Handle the travel inquiry form and open the user's email application.
         const travelForm = document.getElementById('travel-form');
         const successMessage = document.getElementById('success-message');
 
@@ -286,6 +303,7 @@
             travelForm.reset();
         });
 
+        // Show or hide the back-to-top button based on scroll position.
         const backToTopButton = document.querySelector('.back-to-top');
 
         backToTopButton.addEventListener('click', function () {
@@ -301,6 +319,7 @@
         });
     </script>
 
+    <!-- Site footer and secondary navigation -->
     <footer class="site-footer">
         <div class="container footer-content">
             <div class="footer-main">

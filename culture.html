@@ -1,6 +1,11 @@
+<!--
+    Culture and attractions page for Explore Ghana.
+    This page presents Ghanaian traditions, currency history, and visitor attractions.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Document metadata and shared resources -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ghanaian Culture &amp; Attractions | Explore Ghana</title>
@@ -9,12 +14,14 @@
     <script src="image-interactions.js" defer></script>
 </head>
 <body>
+    <!-- Main site header and navigation -->
     <header class="site-header site-header--solid">
         <div class="container header-content">
             <a class="brand brand-logo" href="index.html" aria-label="Akwaaba! Explore Ghana">
                 <img src="images/logo/logo.jpg" alt="Explore Ghana logo" class="brand-logo-image">
             </a>
             <nav aria-label="Main navigation">
+                <!-- Desktop navigation links -->
                 <ul class="navigation">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Ghana</a></li>
@@ -22,6 +29,7 @@
                     <li><a href="#currency">Currency</a></li>
                     <li><a href="food.html">Ghanaian Food</a></li>
                 </ul>
+                <!-- Mobile navigation menu -->
                 <details class="mobile-menu">
                     <summary aria-label="Open or close the main menu">
                         <span class="menu-icon" aria-hidden="true"></span>
@@ -39,6 +47,7 @@
     </header>
 
     <main>
+        <!-- Page introduction -->
         <section class="hero destination-hero">
             <div class="container hero-content">
                 <p class="eyebrow">Traditions, history, and places to explore</p>
@@ -47,11 +56,13 @@
             </div>
         </section>
 
+        <!-- Ghanaian culture overview and image galleries -->
         <section class="section section-soft" id="ghanaian-culture">
             <div class="container">
                 <p class="eyebrow">Many communities, many traditions</p>
                 <h2>Discover Ghanaian Culture</h2>
                 <p class="section-intro">Ghana's cultural traditions vary between communities. These examples offer a starting point, not a description of every Ghanaian experience.</p>
+                <!-- General cultural topic cards -->
                 <div class="topic-grid">
                     <article class="topic-card">
                         <h3>Clothing and textiles</h3>
@@ -75,6 +86,7 @@
                     </article>
                 </div>
 
+                <!-- Clothing and textile photographs -->
                 <h3>Clothing and textiles</h3>
                 <p class="section-intro">Ghanaian fashion and textile traditions reflect creativity, identity, and craftsmanship across communities.</p>
                 <div class="photo-gallery">
@@ -128,6 +140,7 @@
                     </figure>
                 </div>
 
+                <!-- Festival photographs -->
                 <h3>Festival photographs</h3>
                 <p class="section-intro">Explore photographs from festivals celebrated by communities across Ghana.</p>
                 <div class="photo-gallery">
@@ -175,11 +188,13 @@
             </div>
         </section>
 
+        <!-- Currency history -->
         <section class="section" id="currency">
             <div class="container">
                 <p class="eyebrow">From pounds to cedis</p>
                 <h2>Ghana's Currencies: Then and Now</h2>
                 <p class="section-intro">Explore how the money used in Ghana has changed over time, from currencies used before independence to the cedi used today.</p>
+                <!-- Each card represents a major period in Ghana's currency history -->
                 <div class="topic-grid">
                     <article class="topic-card currency-card">
                         <p class="currency-period">Before independence</p>
@@ -342,12 +357,16 @@
             </div>
         </section>
 
+        <!-- Attractions section with expandable destination cards -->
+
         <section class="section" id="attractions">
             <div class="container">
                 <p class="eyebrow">History, wildlife, and landscapes</p>
                 <h2>Explore Ghana's Attractions</h2>
                 <p class="section-intro">Browse the attractions together instead of by region. Open a card for its location, a short introduction, and photographs.</p>
                 <p class="source-note">These notes are introductions, not visitor instructions. Opening hours, access, and facilities can change; confirm details with each site before travelling.</p>
+                
+                <!-- The details element allows visitors to expand one attraction at a time -->
                 <div class="destination-list">
                 <details class="destination-card" id="aburi-botanical-gardens">
                                             <summary><span>Aburi Botanical Gardens</span><span class="card-location">Aburi</span></summary>
@@ -735,7 +754,7 @@
                                                     <figure>
                                                         <img src="images/black star gate and independence square/03.jpg" alt="Photograph of Independence Square" loading="lazy">
                                                         <figcaption>Independence Square </figcaption>
-                                                    </figure>
+                                                    </figure> 
                                                 </div>
                                             </div>
                                         </details>
@@ -1288,6 +1307,7 @@
         </section>
     </main>
 
+    <!-- Site footer and secondary navigation -->
     <footer class="site-footer">
         <div class="container footer-content">
             <div class="footer-main">
